@@ -85,7 +85,7 @@ const mernStudents = students.filter((s) => {
 
 console.log(mernStudents);
 
-// 5. Display students who scored more than 75 marks
+// Q4. Display students who scored more than 75 marks
 
 console.log("Students Scoring More Than 75:");
 
@@ -95,7 +95,7 @@ const highMarks = students.filter((s) => {
 
 console.log(highMarks);
 
-// 6. Find student whose ID is 3
+// Q5. Find student whose ID is 3
 
 console.log("Student With ID 3:");
 
@@ -105,7 +105,7 @@ const student = students.find((s) => {
 
 console.log(student);
 
-// 7. Sort students by marks in descending order
+// Q6. Sort students by marks in descending order
 
 console.log("Students Sorted By Marks:");
 
@@ -115,7 +115,7 @@ const sortedStudents = [...students].sort((a, b) => {
 
 console.log(sortedStudents);
 
-// 8. Display student names in uppercase
+// Q7. Display student names in uppercase
 
 console.log("Student Names In Uppercase:");
 

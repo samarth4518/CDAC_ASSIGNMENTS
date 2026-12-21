@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission | Sunbeam Institute of Information Technology</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Live Updates Bar -->
+  <div class="live-updates">
+    <div class="live-updates-label">
+      <i class="ri-megaphone-line"></i> Live Updates :
+    </div>
+    <div class="live-updates-items">
+      <span>Next CDAC Batch Commencement: 25 February 2027</span>
+      <span>✦ C-CAT Application: 25 November 2026 to 29 December 2026</span>
+      <span>✦ C-CAT at Test Centres: 9 &amp; 10 January 2027</span>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo" aria-label="Sunbeam Institute Home">
+      <img src="./images/logo.png" alt="Sunbeam Institute of Information Technology Logo">
+    </a>
+
+    <div class="mid-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="admission.html" class="active">Admission</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="right-nav">
+      <span class="nav-phone">
+        <i class="ri-phone-line"></i> +91 82828 29806
+      </span>
+      <div class="nav-auth-group">
+        <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="page-hero">
+    <span class="page-hero-badge">C-CAT February 2027 Cycle</span>
+    <h1>Admissions &amp; Enquiry</h1>
+    <p>Learn about the C-DAC C-CAT selection workflow, upcoming schedule dates, eligibility criteria, and submit your admission enquiry.</p>
+  </header>
+
+  <!-- Admission Steps -->
+  <section class="section">
+    <div class="section-header">
+      <h2>Step-by-Step Admission Process</h2>
+      <p>Admissions to all C-DAC Post Graduate programmes at Sunbeam are conducted through C-DAC's centralized C-CAT exam.</p>
+    </div>
+
+    <div class="grid-4">
+      <div class="card">
+        <div class="card-icon">1</div>
+        <h3>C-CAT Registration</h3>
+        <p>Register online on the official C-DAC portal between 25 November 2026 and 29 December 2026 and choose your exam sections.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">2</div>
+        <h3>Appear for C-CAT</h3>
+        <p>Take the Computerized Common Admission Test at designated test centres on 9 &amp; 10 January 2027.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">3</div>
+        <h3>Counselling &amp; Allotment</h3>
+        <p>Submit Sunbeam (Pune / Karad) as your preferred centre during online counselling based on your C-CAT rank.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">4</div>
+        <h3>Fee Payment &amp; Joining</h3>
+        <p>Pay the initial seat confirmation installment, complete document verification, and join classes starting 25 Feb 2027.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Dates + Enquiry Form -->
+  <div class="section-alt">
+    <div class="section-alt-inner">
+      <div class="grid-2" style="align-items: start;">
+        <!-- Important Info -->
+        <div style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="card">
+            <div class="card-icon"><i class="ri-calendar-event-line"></i></div>
+            <h3>Important Dates (Feb 2027 Batch)</h3>
+            <ul class="check-list">
+              <li><i class="ri-time-line"></i> <strong>C-CAT Application Window:</strong> 25 Nov 2026 – 29 Dec 2026</li>
+              <li><i class="ri-time-line"></i> <strong>C-CAT Exam Dates:</strong> 9 &amp; 10 January 2027</li>
+              <li><i class="ri-time-line"></i> <strong>Batch Commencement:</strong> 25 February 2027</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-icon"><i class="ri-graduation-cap-line"></i></div>
+            <h3>General Eligibility</h3>
+            <ul class="check-list">
+              <li><i class="ri-checkbox-circle-line"></i> Graduate in Engineering (B.E. / B.Tech) or equivalent (MCA, M.Sc. IT/CS)</li>
+              <li><i class="ri-checkbox-circle-line"></i> Minimum qualifying aggregate percentage as specified by C-DAC ACTS</li>
+              <li><i class="ri-checkbox-circle-line"></i> Valid C-CAT rank for C-DAC PG Diploma / PG Certificate courses</li>
+              <li><i class="ri-checkbox-circle-line"></i> Pre-CAT &amp; Modular courses open directly to students &amp; graduates</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Admission Enquiry Form (Extended from Day04 Assignment-3) -->
+        <div class="form-card">
+          <h2 style="font-size: 24px; margin-bottom: 6px;">Admission Enquiry Form</h2>
+          <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 22px;">Fill out the form below to receive counselling guidance and batch details from our admissions team.</p>
+
+          <form action="#" method="post" data-demo-form data-success-msg="Thank you! Your admission enquiry has been recorded. Our Sunbeam counselling team will reach out shortly.">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form-control" placeholder="Enter your 10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="campus">Preferred Campus</label>
+              <select id="campus" name="campus" class="form-control" required>
+                <option value="">-- Select Campus --</option>
+                <option value="Pune - Hinjawadi">Pune (Hinjawadi IT Park)</option>
+                <option value="Pune - Market Yard">Pune (Market Yard)</option>
+                <option value="Karad">Karad (Anuda Chambers)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="course">Select Course</label>
+              <select id="course" name="course" class="form-control" required>
+                <option value="">-- Select a Course --</option>
+                <option value="PG-DAC">PG-DAC (Advanced Computing)</option>
+                <option value="PG-DBDA">PG-DBDA (Big Data Analytics)</option>
+                <option value="PG-DMC">PG-DMC (Mobile Computing)</option>
+                <option value="PG-DESD">PG-DESD (Embedded Systems Design)</option>
+                <option value="PG-DITISS">PG-DITISS (IT Infrastructure &amp; Security)</option>
+                <option value="Pre-CAT">Pre-CAT Preparation Course</option>
+                <option value="Internship / Modular">Internship / Modular Courses</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Address / City</label>
+              <textarea id="address" name="address" class="form-control" placeholder="Enter your residential address or city" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+            <div class="form-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Sunbeam Institute of Information Technology</h4>
+        <p>An authorized C-DAC ACTS training center committed to transforming graduates into skilled software professionals.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="login.html">Student Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Pune Campus (Hinjawadi)</h4>
+        <p>"Sunbeam IT Park", Phase 2, Rajiv Gandhi Infotech Park, Hinjawadi, Pune - 411057</p>
+        <p>Phone: +91 82828 29805 / 29806</p>
+        <p>Email: siit@sunbeaminfo.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Karad Campus</h4>
+        <p>"Anuda Chambers", 203 Shaniwar Peth, Near Gujar Hospital, Karad - 415110</p>
+        <p>Phone: 02164 - 225500 / 225800</p>
+        <p>Email: siitkarad@sunbeaminfo.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Sunbeam Institute of Information Technology. All Rights Reserved.</span>
+      <span>Reference: https://sunbeaminfo.com/</span>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

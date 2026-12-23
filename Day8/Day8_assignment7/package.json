@@ -1,0 +1,25 @@
+{
+  "name": "cdac_assignments",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samarth4518/CDAC_ASSIGNMENTS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/samarth4518/CDAC_ASSIGNMENTS/issues"
+  },
+  "homepage": "https://github.com/samarth4518/CDAC_ASSIGNMENTS#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}
